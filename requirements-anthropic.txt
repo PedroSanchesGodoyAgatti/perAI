@@ -1,0 +1,4 @@
+# Versão com a API da Anthropic (Claude).
+-r requirements-base.txt
+anthropic>=0.40
+langchain-anthropic>=1.0

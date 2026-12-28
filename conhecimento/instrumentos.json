@@ -1,0 +1,110 @@
+{
+  "_aviso": "Itens completos dos três instrumentos. Os textos do Copenhagen Burnout Inventory e do Oldenburg Burnout Inventory são traduções de trabalho do grupo a partir dos originais em inglês: antes de qualquer uso com pessoas reais, troque-os pela redação das versões brasileiras validadas (veja as referências). Basta editar este arquivo: o código não precisa mudar.",
+  "instrumentos": {
+    "bat12": {
+      "nome": "Burnout Assessment Tool, versão de 12 itens",
+      "autores": "Schaufeli, De Witte e Desart (2019); versão de 12 itens: Hadžibajramović, Schaufeli e De Witte (2022)",
+      "brasil": "Sinval, Vazquez, Hutz, Schaufeli e Silva (2022)",
+      "licenca": "Uso gratuito para fins não comerciais (manual do Burnout Assessment Tool)",
+      "instrucao": "As frases abaixo falam de como você se sente no trabalho. Marque com que frequência cada uma acontece com você.",
+      "escala_texto": "média dos 3 itens de cada dimensão, de 1 (nunca) a 5 (sempre)",
+      "minimo": 1, "maximo": 5,
+      "opcoes": {"frequencia": [["Nunca", 1], ["Raramente", 2], ["Às vezes", 3], ["Frequentemente", 4], ["Sempre", 5]]},
+      "dimensoes": {
+        "Exaustão": {"nome": "exaustão", "descricao": "Cansaço físico e mental intenso ligado ao trabalho, com dificuldade de recuperar a energia.", "forcas_de": ["Exaustão"]},
+        "Distanciamento": {"nome": "distanciamento mental", "descricao": "Falta de entusiasmo, aversão ou cinismo em relação ao trabalho.", "forcas_de": ["Distanciamento"]},
+        "Cognitivo": {"nome": "prejuízo cognitivo", "descricao": "Dificuldade de foco, concentração e memória no trabalho, com mais erros.", "forcas_de": ["Cognitivo"]},
+        "Emocional": {"nome": "prejuízo emocional", "descricao": "Dificuldade de controlar as emoções no trabalho, com reações exageradas.", "forcas_de": ["Emocional"]}
+      },
+      "itens": [
+        {"id": "BAT1", "dimensao": "Exaustão", "texto": "No trabalho, sinto-me mentalmente exausto(a).", "opcoes": "frequencia"},
+        {"id": "BAT3", "dimensao": "Exaustão", "texto": "Depois de um dia de trabalho, tenho dificuldade de recuperar minha energia.", "opcoes": "frequencia"},
+        {"id": "BAT4", "dimensao": "Exaustão", "texto": "No trabalho, sinto-me fisicamente exausto(a).", "opcoes": "frequencia"},
+        {"id": "BAT9", "dimensao": "Distanciamento", "texto": "Tenho dificuldade de encontrar entusiasmo pelo meu trabalho.", "opcoes": "frequencia"},
+        {"id": "BAT11", "dimensao": "Distanciamento", "texto": "Sinto forte aversão ao meu trabalho.", "opcoes": "frequencia"},
+        {"id": "BAT13", "dimensao": "Distanciamento", "texto": "Sou cínico(a) quanto ao que meu trabalho significa para os outros.", "opcoes": "frequencia"},
+        {"id": "BAT14", "dimensao": "Cognitivo", "texto": "No trabalho, tenho dificuldade de manter o foco.", "opcoes": "frequencia"},
+        {"id": "BAT17", "dimensao": "Cognitivo", "texto": "Quando estou trabalhando, tenho dificuldade de me concentrar.", "opcoes": "frequencia"},
+        {"id": "BAT18", "dimensao": "Cognitivo", "texto": "Cometo erros no trabalho porque estou com a cabeça em outras coisas.", "opcoes": "frequencia"},
+        {"id": "BAT19", "dimensao": "Emocional", "texto": "No trabalho, sinto-me incapaz de controlar minhas emoções.", "opcoes": "frequencia"},
+        {"id": "BAT20", "dimensao": "Emocional", "texto": "Não me reconheço na forma como reajo emocionalmente no trabalho.", "opcoes": "frequencia"},
+        {"id": "BAT23", "dimensao": "Emocional", "texto": "No trabalho, posso reagir de forma exagerada sem querer.", "opcoes": "frequencia"}
+      ],
+      "cortes": {"total": [2.54, 2.96], "texto": "Pontos de corte do total (2,54 e 2,96) vêm de amostras da Holanda, Bélgica e Finlândia e são provisórios; não há cortes validados para o Brasil."}
+    },
+    "copenhagen": {
+      "nome": "Copenhagen Burnout Inventory",
+      "autores": "Kristensen, Borritz, Villadsen e Christensen (2005)",
+      "brasil": "Versões brasileiras validadas com docentes e profissionais de saúde",
+      "licenca": "Domínio público (autores do instrumento)",
+      "instrucao": "As perguntas falam de cansaço na sua vida, no seu trabalho e no atendimento às pessoas com quem você trabalha (clientes, pacientes, alunos, usuários). Marque a resposta que mais combina com você.",
+      "escala_texto": "média dos itens de cada escala, de 0 a 100 (100 = maior nível de burnout)",
+      "minimo": 0, "maximo": 100,
+      "opcoes": {
+        "frequencia": [["Sempre", 100], ["Frequentemente", 75], ["Às vezes", 50], ["Raramente", 25], ["Nunca ou quase nunca", 0]],
+        "grau": [["Em grau muito alto", 100], ["Em grau alto", 75], ["Em certo grau", 50], ["Em grau baixo", 25], ["Em grau muito baixo", 0]]
+      },
+      "dimensoes": {
+        "Pessoal": {"nome": "burnout pessoal", "descricao": "Cansaço físico e emocional na vida em geral, sem atribuir a causa ao trabalho.", "forcas_de": ["Exaustão"]},
+        "Trabalho": {"nome": "burnout ligado ao trabalho", "descricao": "Cansaço que a pessoa atribui ao próprio trabalho.", "forcas_de": ["Exaustão", "Distanciamento"]},
+        "Clientes": {"nome": "burnout ligado às pessoas atendidas", "descricao": "Cansaço que a pessoa atribui ao trabalho com clientes, pacientes, alunos ou usuários.", "forcas_de": ["Exaustão", "Emocional"], "opcional": true}
+      },
+      "itens": [
+        {"id": "CBI_P1", "dimensao": "Pessoal", "texto": "Com que frequência você se sente cansado(a)?", "opcoes": "frequencia"},
+        {"id": "CBI_P2", "dimensao": "Pessoal", "texto": "Com que frequência você se sente fisicamente esgotado(a)?", "opcoes": "frequencia"},
+        {"id": "CBI_P3", "dimensao": "Pessoal", "texto": "Com que frequência você se sente emocionalmente esgotado(a)?", "opcoes": "frequencia"},
+        {"id": "CBI_P4", "dimensao": "Pessoal", "texto": "Com que frequência você pensa: \"Não aguento mais\"?", "opcoes": "frequencia"},
+        {"id": "CBI_P5", "dimensao": "Pessoal", "texto": "Com que frequência você se sente desgastado(a)?", "opcoes": "frequencia"},
+        {"id": "CBI_P6", "dimensao": "Pessoal", "texto": "Com que frequência você se sente fraco(a) e suscetível a ficar doente?", "opcoes": "frequencia"},
+        {"id": "CBI_T1", "dimensao": "Trabalho", "texto": "Seu trabalho é emocionalmente desgastante?", "opcoes": "grau"},
+        {"id": "CBI_T2", "dimensao": "Trabalho", "texto": "Você se sente esgotado(a) por causa do seu trabalho?", "opcoes": "grau"},
+        {"id": "CBI_T3", "dimensao": "Trabalho", "texto": "Seu trabalho deixa você frustrado(a)?", "opcoes": "grau"},
+        {"id": "CBI_T4", "dimensao": "Trabalho", "texto": "Você se sente desgastado(a) ao final do dia de trabalho?", "opcoes": "frequencia"},
+        {"id": "CBI_T5", "dimensao": "Trabalho", "texto": "Você se sente exausto(a) pela manhã só de pensar em mais um dia de trabalho?", "opcoes": "frequencia"},
+        {"id": "CBI_T6", "dimensao": "Trabalho", "texto": "Você sente que cada hora de trabalho é cansativa para você?", "opcoes": "frequencia"},
+        {"id": "CBI_T7", "dimensao": "Trabalho", "texto": "Você tem energia suficiente para a família e os amigos no tempo livre?", "opcoes": "frequencia", "invertido": true},
+        {"id": "CBI_C1", "dimensao": "Clientes", "texto": "Você acha difícil trabalhar com as pessoas que atende?", "opcoes": "grau"},
+        {"id": "CBI_C2", "dimensao": "Clientes", "texto": "Você acha frustrante trabalhar com as pessoas que atende?", "opcoes": "grau"},
+        {"id": "CBI_C3", "dimensao": "Clientes", "texto": "Trabalhar com as pessoas que você atende consome a sua energia?", "opcoes": "grau"},
+        {"id": "CBI_C4", "dimensao": "Clientes", "texto": "Você sente que dá mais do que recebe quando trabalha com as pessoas que atende?", "opcoes": "grau"},
+        {"id": "CBI_C5", "dimensao": "Clientes", "texto": "Você se sente cansado(a) de trabalhar com as pessoas que atende?", "opcoes": "frequencia"},
+        {"id": "CBI_C6", "dimensao": "Clientes", "texto": "Às vezes você se pergunta por quanto tempo vai conseguir continuar trabalhando com as pessoas que atende?", "opcoes": "frequencia"}
+      ],
+      "nao_se_aplica": {"dimensao": "Clientes", "texto": "Não trabalho atendendo pessoas (clientes, pacientes, alunos ou usuários)"},
+      "cortes": {"texto": "O Copenhagen Burnout Inventory não tem pontos de corte validados para o Brasil; os escores são descritos sem classificação."}
+    },
+    "oldenburg": {
+      "nome": "Oldenburg Burnout Inventory",
+      "autores": "Demerouti, Bakker, Vardakou e Kantas (2003); Demerouti e Bakker (2008)",
+      "brasil": "Schuster e Dias (2018); Sinval, Queirós, Pasian e Marôco (2019)",
+      "licenca": "Uso livre em pesquisa, com citação dos autores",
+      "instrucao": "Leia cada frase sobre o seu trabalho e marque o quanto você concorda ou discorda dela. Algumas frases são positivas e outras negativas: não há respostas certas ou erradas.",
+      "escala_texto": "média dos 8 itens de cada dimensão, de 1 a 4 (4 = maior nível de burnout, com os itens positivos invertidos)",
+      "minimo": 1, "maximo": 4,
+      "opcoes": {"concordancia": [["Concordo totalmente", 1], ["Concordo", 2], ["Discordo", 3], ["Discordo totalmente", 4]]},
+      "dimensoes": {
+        "Exaustão": {"nome": "exaustão", "descricao": "Esgotamento físico, emocional e cognitivo causado pelas demandas do trabalho.", "forcas_de": ["Exaustão"]},
+        "Desengajamento": {"nome": "desengajamento", "descricao": "Afastamento do trabalho: perda de interesse, visão negativa e trabalho no automático.", "forcas_de": ["Distanciamento"]}
+      },
+      "itens": [
+        {"id": "OLBI1", "dimensao": "Desengajamento", "texto": "Sempre encontro aspectos novos e interessantes no meu trabalho.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI2", "dimensao": "Exaustão", "texto": "Há dias em que me sinto cansado(a) antes mesmo de chegar ao trabalho.", "opcoes": "concordancia"},
+        {"id": "OLBI3", "dimensao": "Desengajamento", "texto": "Acontece cada vez mais de eu falar do meu trabalho de forma negativa.", "opcoes": "concordancia"},
+        {"id": "OLBI4", "dimensao": "Exaustão", "texto": "Depois do trabalho, preciso de mais tempo do que antes para relaxar e me sentir melhor.", "opcoes": "concordancia"},
+        {"id": "OLBI5", "dimensao": "Exaustão", "texto": "Consigo tolerar muito bem a pressão do meu trabalho.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI6", "dimensao": "Desengajamento", "texto": "Ultimamente, tenho pensado menos no trabalho e feito minhas tarefas quase mecanicamente.", "opcoes": "concordancia"},
+        {"id": "OLBI7", "dimensao": "Desengajamento", "texto": "Vejo meu trabalho como um desafio positivo.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI8", "dimensao": "Exaustão", "texto": "Durante o trabalho, frequentemente me sinto emocionalmente esgotado(a).", "opcoes": "concordancia"},
+        {"id": "OLBI9", "dimensao": "Desengajamento", "texto": "Com o tempo, a gente pode acabar se desligando desse tipo de trabalho.", "opcoes": "concordancia"},
+        {"id": "OLBI10", "dimensao": "Exaustão", "texto": "Depois do trabalho, tenho energia suficiente para as minhas atividades de lazer.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI11", "dimensao": "Desengajamento", "texto": "Às vezes sinto aversão às minhas tarefas de trabalho.", "opcoes": "concordancia"},
+        {"id": "OLBI12", "dimensao": "Exaustão", "texto": "Depois do trabalho, geralmente me sinto desgastado(a) e cansado(a).", "opcoes": "concordancia"},
+        {"id": "OLBI13", "dimensao": "Desengajamento", "texto": "Este é o único tipo de trabalho que consigo me imaginar fazendo.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI14", "dimensao": "Exaustão", "texto": "Normalmente, consigo dar conta bem da quantidade de trabalho.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI15", "dimensao": "Desengajamento", "texto": "Sinto-me cada vez mais envolvido(a) com o meu trabalho.", "opcoes": "concordancia", "positivo": true},
+        {"id": "OLBI16", "dimensao": "Exaustão", "texto": "Quando trabalho, geralmente me sinto cheio(a) de energia.", "opcoes": "concordancia", "positivo": true}
+      ],
+      "cortes": {"texto": "O Oldenburg Burnout Inventory não tem pontos de corte validados para o Brasil; os escores são descritos sem classificação."}
+    }
+  }
+}

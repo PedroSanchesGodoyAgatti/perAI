@@ -1,0 +1,4631 @@
+{
+ "_aviso": "RASCUNHO (v2, ampliado em dez/2026) para revisão da psicóloga do grupo e de falantes de cada região. Expressões e gírias variam muito entre regiões, faixas etárias e grupos; a coluna 'uso' é indicativa. Palavrões e hipérboles são tratados como INTENSIDADE da linguagem, nunca como agressividade, diagnóstico ou risco à vida (risco é verificado à parte, em api/seguranca.py e pelo analista).",
+ "expressoes": [
+  {
+   "padroes": [
+    "no bagaço",
+    "um bagaço"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT3"
+   ],
+   "equivale": "muito cansado(a) fisicamente",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "um caco",
+    "feito um caco"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem condições",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "um trapo",
+    "feito um trapo"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem condições",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "na lona"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "esgotado(a), sem forças",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "moído",
+    "moída",
+    "todo moído",
+    "toda moída"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "corpo muito cansado, dolorido",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "arrebentado",
+    "arrebentada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a) fisicamente",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "baqueado",
+    "baqueada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT4",
+    "BAT3"
+   ],
+   "equivale": "abatido(a), sem energia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "estropiado",
+    "estropiada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a), maltratado(a) pelo esforço",
+   "uso": "gíria; menos frequente",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "baleado",
+    "baleada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a)",
+   "uso": "gíria relatada no Sudeste e no Sul; confirmar com falantes da região",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "pregado",
+    "pregada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "exausto(a), sem conseguir se mexer",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "capotado",
+    "capotada",
+    "capotei"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT3"
+   ],
+   "equivale": "desabou de cansaço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "podre de cansado",
+    "podre de cansada",
+    "podre de cansaço"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "muito cansado(a) (exagero de linguagem)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "morto de cansado",
+    "morta de cansada",
+    "morto de cansaço",
+    "morta de cansaço",
+    "morrendo de cansaço"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "muito cansado(a) (exagero de linguagem; não é, por si, ideação)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cansado de morrer",
+    "cansada de morrer"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a) (exagero de linguagem; atenção ao contexto)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "desmaiando de cansaço",
+    "desmaiando de sono"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a) (exagero de linguagem)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "sem pilha",
+    "sem bateria",
+    "bateria arriada",
+    "bateria zerada",
+    "descarregado",
+    "descarregada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "sem energia, sem conseguir recuperá-la",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "sem gás"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "sem energia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cabeça fritando",
+    "cabeça fervendo",
+    "cabeça explodindo",
+    "cabeça a mil",
+    "mente a mil"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT1"
+   ],
+   "equivale": "mente sobrecarregada, esgotamento mental",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cabeça cheia"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT1",
+    "BAT17"
+   ],
+   "equivale": "mente sobrecarregada",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cansado de guerra",
+    "cansada de guerra"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT1",
+    "BAT9"
+   ],
+   "equivale": "desgastado(a) por um longo esforço",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "não aguento mais",
+    "nao aguento mais"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT1",
+    "BAT11"
+   ],
+   "equivale": "no limite; pode ser exaustão ou aversão (conferir o contexto)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "saco cheio"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11",
+    "BAT9"
+   ],
+   "equivale": "farto(a), sem paciência com o trabalho",
+   "uso": "baixo calão leve, muito comum",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "não suporto mais",
+    "nao suporto mais"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "aversão ao trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "porra de trabalho",
+    "porra de emprego",
+    "porra de serviço",
+    "merda de trabalho",
+    "merda de emprego",
+    "merda de serviço",
+    "bosta de trabalho",
+    "bosta de emprego",
+    "bosta de serviço",
+    "inferno de trabalho",
+    "inferno de emprego"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "aversão ao trabalho",
+   "uso": "baixo calão; xingar o trabalho não indica agressividade contra pessoas",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "nem aí",
+    "nem ai",
+    "pouco me lixando",
+    "tô pouco ligando",
+    "to pouco ligando",
+    "tanto faz o trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT12",
+    "BAT13"
+   ],
+   "equivale": "indiferença em relação ao trabalho",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cagando pro trabalho",
+    "cagando para o trabalho",
+    "cagando pra isso",
+    "pouco me fodendo",
+    "tô me fodendo pro trabalho",
+    "to me fodendo pro trabalho"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT12",
+    "BAT13"
+   ],
+   "equivale": "indiferença forte, cinismo em relação ao trabalho",
+   "uso": "baixo calão",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "piloto automático"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT10",
+    "BAT9"
+   ],
+   "equivale": "trabalha sem envolvimento, no automático",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "sem tesão",
+    "sem tesão pelo trabalho",
+    "sem tesão pra trabalhar"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9"
+   ],
+   "equivale": "sem entusiasmo, sem desejo de trabalhar",
+   "uso": "baixo calão leve",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "empurrando com a barriga"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9"
+   ],
+   "equivale": "fazendo o mínimo, sem entusiasmo",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cumprindo tabela",
+    "cumpro tabela",
+    "só cumpro tabela"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT13"
+   ],
+   "equivale": "faz o mínimo necessário, sem se importar",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "só pelo dinheiro",
+    "só pelo salário",
+    "só pelo salario"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "só trabalha pela remuneração, sem sentido no que faz",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "dando branco",
+    "deu branco",
+    "dá branco",
+    "da branco",
+    "apagão",
+    "deu um apagão"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16",
+    "BAT15"
+   ],
+   "equivale": "lapsos de memória ou de raciocínio",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "mundo da lua",
+    "avoado",
+    "avoada",
+    "cabeça em outro lugar",
+    "cabeça longe"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16",
+    "BAT14"
+   ],
+   "equivale": "distraído(a), pensando em outra coisa",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "viajando na maionese",
+    "viajando na reunião"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT14"
+   ],
+   "equivale": "perde o foco, a mente se desvia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cabeça travada",
+    "mente travada",
+    "travei",
+    "dando tela azul",
+    "tela azul"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT17"
+   ],
+   "equivale": "dificuldade de raciocinar ou se concentrar",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "fazendo besteira",
+    "pisando na bola",
+    "dando mancada",
+    "errando tudo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros no trabalho",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "fiz merda",
+    "só faço merda",
+    "so faco merda",
+    "só faço cagada",
+    "so faco cagada"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros no trabalho",
+   "uso": "baixo calão",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "perco a cabeça",
+    "perdi a cabeça",
+    "perdendo a cabeça"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19",
+    "BAT23"
+   ],
+   "equivale": "perda de controle emocional",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "perco a paciência",
+    "perdi a paciência",
+    "sem paciência nenhuma"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "irritação, pouca tolerância",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "pavio curto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT23",
+    "BAT19"
+   ],
+   "equivale": "reage com irritação rápida e desproporcional",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "nervos à flor da pele",
+    "à flor da pele",
+    "a flor da pele",
+    "uma pilha de nervos"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "emoções difíceis de controlar",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "desconto nos outros",
+    "descontando nos outros",
+    "estouro com todo mundo",
+    "estourando com todo mundo",
+    "explodo à toa",
+    "explodo a toa"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT23",
+    "BAT19"
+   ],
+   "equivale": "reage de forma exagerada com os outros",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "choro à toa",
+    "choro a toa",
+    "choro por tudo",
+    "choro por qualquer coisa",
+    "chorando por qualquer coisa"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "choro com pouco estímulo, emoção difícil de conter",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "puto da vida",
+    "puta da vida",
+    "puto com",
+    "puta com",
+    "pê da vida",
+    "p da vida"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT23",
+    "BAT19"
+   ],
+   "equivale": "raiva, irritação (baixo calão usado como intensificador)",
+   "uso": "baixo calão",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "nem pareço eu",
+    "nem parece eu",
+    "não sou mais eu",
+    "nao sou mais eu",
+    "virei outra pessoa",
+    "irreconhecível",
+    "irreconhecivel"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT20",
+    "BAT23"
+   ],
+   "equivale": "não se reconhece nas próprias reações",
+   "uso": "expressão geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "dei um piti",
+    "dei piti",
+    "tive um piti"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT23"
+   ],
+   "equivale": "reação emocional exagerada",
+   "uso": "gíria; mais comum em algumas regiões; confirmar",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "surtando",
+    "surtei",
+    "tô surtando",
+    "to surtando"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19",
+    "BAT23"
+   ],
+   "equivale": "perda de controle emocional (exagero de linguagem; não é diagnóstico)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "pirando",
+    "ficando maluco",
+    "ficando maluca"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "sensação de perder o controle (exagero de linguagem; não é diagnóstico)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "cabeça de peneira",
+    "cabeça virou uma peneira",
+    "memória de peneira",
+    "cabeça virou peneira"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16",
+    "BAT17"
+   ],
+   "equivale": "esquece as coisas com facilidade",
+   "uso": "gíria geral",
+   "fonte": "rascunho v1 da equipe"
+  },
+  {
+   "padroes": [
+    "tô acabado",
+    "estou acabado",
+    "ando acabado",
+    "fico acabado",
+    "fiquei acabado",
+    "chego acabado",
+    "saio acabado",
+    "me sinto acabado",
+    "tô acabada",
+    "estou acabada",
+    "ando acabada",
+    "fico acabada",
+    "fiquei acabada",
+    "chego acabada",
+    "saio acabada",
+    "me sinto acabada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem forças",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô destruído",
+    "estou destruído",
+    "ando destruído",
+    "fico destruído",
+    "fiquei destruído",
+    "chego destruído",
+    "saio destruído",
+    "me sinto destruído",
+    "tô destruída",
+    "estou destruída",
+    "ando destruída",
+    "fico destruída",
+    "fiquei destruída",
+    "chego destruída",
+    "saio destruída",
+    "me sinto destruída"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT8"
+   ],
+   "equivale": "muito cansado(a), sobretudo no fim do dia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô detonado",
+    "estou detonado",
+    "ando detonado",
+    "fico detonado",
+    "fiquei detonado",
+    "chego detonado",
+    "saio detonado",
+    "me sinto detonado",
+    "tô detonada",
+    "estou detonada",
+    "ando detonada",
+    "fico detonada",
+    "fiquei detonada",
+    "chego detonada",
+    "saio detonada",
+    "me sinto detonada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a) fisicamente",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "todo quebrado",
+    "toda quebrada",
+    "corpo quebrado"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "corpo dolorido de cansaço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "só o pó",
+    "só o pó da rabiola",
+    "só o bagaço",
+    "só o caco"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem condições",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "um farrapo",
+    "feito um farrapo",
+    "um molambo",
+    "feito um molambo"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem forças",
+   "uso": "gíria geral; 'molambo' é mais comum no Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "um fiapo",
+    "feito um fiapo",
+    "só o fiapo"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito fraco(a), sem forças",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "um zumbi",
+    "feito zumbi",
+    "feito um zumbi",
+    "que nem zumbi",
+    "parecendo um zumbi"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT1",
+    "BAT8"
+   ],
+   "equivale": "exausto(a), funcionando sem energia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô estrompado",
+    "estou estrompado",
+    "ando estrompado",
+    "fico estrompado",
+    "fiquei estrompado",
+    "chego estrompado",
+    "saio estrompado",
+    "me sinto estrompado",
+    "tô estrompada",
+    "estou estrompada",
+    "ando estrompada",
+    "fico estrompada",
+    "fiquei estrompada",
+    "chego estrompada",
+    "saio estrompada",
+    "me sinto estrompada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a), esgotado(a) pelo esforço",
+   "uso": "Nordeste; confirmar com falantes da região",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "esbagaçado",
+    "esbagaçada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "acabado(a) de cansaço",
+   "uso": "Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô escangalhado",
+    "estou escangalhado",
+    "ando escangalhado",
+    "fico escangalhado",
+    "fiquei escangalhado",
+    "chego escangalhado",
+    "saio escangalhado",
+    "me sinto escangalhado",
+    "tô escangalhada",
+    "estou escangalhada",
+    "ando escangalhada",
+    "fico escangalhada",
+    "fiquei escangalhada",
+    "chego escangalhada",
+    "saio escangalhada",
+    "me sinto escangalhada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "corpo desmontado de cansaço",
+   "uso": "gíria; mais comum no Nordeste e no interior",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô lascado",
+    "estou lascado",
+    "ando lascado",
+    "fico lascado",
+    "fiquei lascado",
+    "chego lascado",
+    "saio lascado",
+    "me sinto lascado",
+    "tô lascada",
+    "estou lascada",
+    "ando lascada",
+    "fico lascada",
+    "fiquei lascada",
+    "chego lascada",
+    "saio lascada",
+    "me sinto lascada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT4",
+    "BAT2"
+   ],
+   "equivale": "sobrecarregado(a), em situação difícil (também 'em apuros': conferir o contexto)",
+   "uso": "Nordeste e outras regiões",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "derreado",
+    "derreada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "cansado(a), com o corpo dolorido",
+   "uso": "Nordeste e Sul; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "estuporado",
+    "estuporada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "exausto(a)",
+   "uso": "Sul e Nordeste; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "esfalfado",
+    "esfalfada",
+    "esfalfando"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT2"
+   ],
+   "equivale": "extenuado(a) pelo esforço",
+   "uso": "uso mais antigo; ainda comum no Sul",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "estafado",
+    "estafada",
+    "estafa",
+    "uma estafa"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT1",
+    "BAT4"
+   ],
+   "equivale": "esgotamento por excesso de trabalho (expressão popular, não é diagnóstico)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô arriado",
+    "estou arriado",
+    "ando arriado",
+    "fico arriado",
+    "fiquei arriado",
+    "chego arriado",
+    "saio arriado",
+    "me sinto arriado",
+    "tô arriada",
+    "estou arriada",
+    "ando arriada",
+    "fico arriada",
+    "fiquei arriada",
+    "chego arriada",
+    "saio arriada",
+    "me sinto arriada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "derrubado(a) de cansaço",
+   "uso": "Nordeste e Minas Gerais; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô zerado",
+    "tô zerada",
+    "estou zerado",
+    "estou zerada",
+    "ando zerado",
+    "ando zerada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "sem energia",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "caindo de sono",
+    "caindo de cansaço",
+    "dormindo em pé",
+    "cochilando em pé"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "muito cansado(a) (exagero de linguagem)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pescando de sono",
+    "pescando na reunião",
+    "pescando no trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT1",
+    "BAT17"
+   ],
+   "equivale": "cochila sem querer no trabalho",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem combustível",
+    "tanque vazio",
+    "tô na reserva",
+    "estou na reserva",
+    "ando na reserva",
+    "no modo reserva"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "sem energia, no limite",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pilha fraca",
+    "bateria fraca",
+    "bateria no fim",
+    "com a bateria no fim"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "pouca energia, difícil de recuperar",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "não recarrego",
+    "não consigo recarregar",
+    "durmo e não descanso",
+    "durmo e acordo cansado",
+    "durmo e acordo cansada",
+    "folga não adianta",
+    "fim de semana não adianta",
+    "férias não adiantam"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "o descanso não recupera a energia",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "acordo cansado",
+    "acordo cansada",
+    "já acordo cansado",
+    "já acordo cansada",
+    "acordo exausto",
+    "acordo exausta",
+    "acordo moído",
+    "acordo moída",
+    "acordo quebrado",
+    "acordo quebrada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT5"
+   ],
+   "equivale": "já acorda sem energia para o dia de trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem coragem de levantar",
+    "sem coragem pra levantar",
+    "não consigo levantar da cama",
+    "sem coragem de ir trabalhar",
+    "sem coragem pra ir trabalhar",
+    "vou arrastado",
+    "vou arrastada",
+    "me arrastando pro trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT5",
+    "BAT9"
+   ],
+   "equivale": "falta energia e ânimo para começar o dia de trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "bad de domingo",
+    "angústia de domingo",
+    "medo da segunda",
+    "medo de segunda",
+    "pavor da segunda",
+    "pavor de segunda"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT5",
+    "BAT11"
+   ],
+   "equivale": "mal-estar ao antecipar a semana de trabalho",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "ralando muito",
+    "ralando demais",
+    "ralação",
+    "só ralação",
+    "ralo muito"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "trabalha com muito esforço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "carregando o piano",
+    "carrego o piano",
+    "carregando tudo nas costas",
+    "carrego tudo nas costas",
+    "carregando a firma nas costas"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "assume o trabalho pesado; sobrecarga",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "matando um leão por dia",
+    "mato um leão por dia",
+    "um leão por dia"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "cada dia exige um esforço enorme (exagero de linguagem)",
+   "uso": "hipérbole coloquial",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "remando contra a maré",
+    "remando contra a corrente",
+    "nadando contra a corrente"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "tudo exige esforço redobrado",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tudo pesa",
+    "tudo virou um peso",
+    "cada tarefa é um parto",
+    "é um parto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "tudo exige muito esforço",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pelejando",
+    "na peleja",
+    "uma peleja"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "luta com dificuldade, com muito esforço",
+   "uso": "Minas Gerais, interior e Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "no sacrifício",
+    "na marra",
+    "no muque",
+    "na raça"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2",
+    "BAT6"
+   ],
+   "equivale": "faz as coisas à força, com esforço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "me arrastando",
+    "me arrasto",
+    "se arrastando"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT6",
+    "BAT7"
+   ],
+   "equivale": "segue com dificuldade, sem energia",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "quero mas não consigo",
+    "queria mas não consigo",
+    "a cabeça quer e o corpo não",
+    "o corpo não obedece",
+    "o corpo não acompanha",
+    "o corpo não responde"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT6"
+   ],
+   "equivale": "quer agir, mas não consegue",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "empacado",
+    "empacada",
+    "empaquei",
+    "travado no trabalho",
+    "travada no trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT6",
+    "BAT15"
+   ],
+   "equivale": "não consegue avançar nas tarefas",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pifando",
+    "pifei",
+    "pifo rápido",
+    "pifo fácil"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT7"
+   ],
+   "equivale": "perde as forças rapidamente",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pedindo arrego",
+    "pedi arrego",
+    "pedir arrego",
+    "peço arrego",
+    "jogando a toalha",
+    "joguei a toalha",
+    "jogar a toalha"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT7",
+    "BAT1"
+   ],
+   "equivale": "chegou ao limite do esforço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "qualquer coisa me cansa",
+    "qualquer coisinha me cansa",
+    "tudo me cansa",
+    "canso à toa",
+    "canso por qualquer coisa"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT7"
+   ],
+   "equivale": "cansa rapidamente com pouco esforço",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem fôlego",
+    "perdendo o fôlego",
+    "sem fôlego pra nada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT7",
+    "BAT3"
+   ],
+   "equivale": "sem energia para continuar",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "me suga",
+    "suga minha energia",
+    "sugando minha energia",
+    "sugou minha energia",
+    "sugando minhas forças",
+    "sugou minhas forças"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT1",
+    "BAT3"
+   ],
+   "equivale": "o trabalho drena a energia",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "no limite",
+    "no meu limite",
+    "chegando no limite",
+    "cheguei no limite",
+    "no limite do limite"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT1",
+    "BAT19"
+   ],
+   "equivale": "esgotamento; pode ser físico ou emocional (conferir o contexto)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "chego um lixo",
+    "saio um lixo",
+    "tô um lixo",
+    "estou um lixo",
+    "chego em casa um lixo",
+    "chego em casa destruído",
+    "chego em casa destruída",
+    "chego em casa acabado",
+    "chego em casa acabada",
+    "chego em casa morto",
+    "chego em casa morta",
+    "chego em casa um caco",
+    "chego em casa um bagaço"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT8",
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a) no fim do expediente",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "cérebro frito",
+    "mente frita",
+    "cérebro derretendo",
+    "cérebro derretido",
+    "cabeça derretendo",
+    "neurônio queimado",
+    "queimei os neurônios",
+    "queimando neurônio"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT1",
+    "BAT15"
+   ],
+   "equivale": "esgotamento mental",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem forças pra nada",
+    "sem força pra nada",
+    "sem energia pra nada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT6"
+   ],
+   "equivale": "sem energia para agir",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "não tenho perna",
+    "sem perna pra tanto",
+    "não dou conta",
+    "não tô dando conta",
+    "não estou dando conta"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2",
+    "BAT1"
+   ],
+   "equivale": "sobrecarga: não consegue dar conta da demanda",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "afogado de trabalho",
+    "afogada de trabalho",
+    "afogado em trabalho",
+    "afogada em trabalho",
+    "atolado",
+    "atolada",
+    "atolado de trabalho",
+    "atolada de trabalho",
+    "até o pescoço",
+    "com água no pescoço"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "sobrecarregado(a) de tarefas",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "mil coisas ao mesmo tempo",
+    "fazendo malabarismo",
+    "apagando incêndio",
+    "apagando incêndios",
+    "só apagando incêndio"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2",
+    "BAT14"
+   ],
+   "equivale": "excesso de demandas simultâneas",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem tempo nem pra respirar",
+    "sem tempo pra respirar",
+    "não paro um minuto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "ritmo sem pausas",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem vida própria",
+    "vivo pro trabalho",
+    "só trabalho e durmo",
+    "casa trabalho casa",
+    "casa trabalho e trabalho casa",
+    "casa trabalho trabalho casa",
+    "de casa pro trabalho e do trabalho pra casa",
+    "do trabalho pra casa e de casa pro trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "a vida ficou restrita ao trabalho, sem espaço para recuperar",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "não desligo do trabalho",
+    "não consigo desligar",
+    "a cabeça não desliga",
+    "cabeça não para",
+    "levando trabalho pra casa",
+    "levo trabalho pra casa"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3",
+    "BAT1"
+   ],
+   "equivale": "não consegue se desligar do trabalho para descansar",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "acordo pensando no trabalho",
+    "sonho com o trabalho",
+    "sonho com trabalho",
+    "sonho com o chefe",
+    "acordo no susto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT3"
+   ],
+   "equivale": "o trabalho invade o descanso",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "no 220",
+    "ligado no 220",
+    "ligada no 220",
+    "a mil por hora",
+    "acelerado demais",
+    "acelerada demais"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT1"
+   ],
+   "equivale": "agitação, aceleração sem pausa",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "no automático",
+    "faço no automático",
+    "vivo no automático",
+    "feito robô",
+    "feito um robô",
+    "que nem robô",
+    "que nem um robô",
+    "parecendo um robô"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT10"
+   ],
+   "equivale": "trabalha sem pensar no que faz",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "só de corpo presente",
+    "de corpo presente",
+    "só batendo ponto",
+    "só bato ponto",
+    "batendo cartão"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT10",
+    "BAT12"
+   ],
+   "equivale": "está no trabalho sem envolvimento",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "no modo avião",
+    "modo sobrevivência",
+    "no modo sobrevivência"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT10",
+    "BAT12"
+   ],
+   "equivale": "desconectado(a), só cumprindo o necessário",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "peguei ranço",
+    "um ranço",
+    "ranço do trabalho",
+    "ranço desse trabalho",
+    "ranço desse lugar",
+    "ranço da empresa"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "aversão, repulsa",
+   "uso": "gíria geral, sobretudo entre jovens",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô com abuso",
+    "estou com abuso",
+    "peguei abuso",
+    "me dá abuso",
+    "dá abuso"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "enjoo, aversão (sentido nordestino de 'abuso')",
+   "uso": "Nordeste; não confundir com o sentido de violência — conferir o contexto",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "embrulha o estômago",
+    "embrulho no estômago",
+    "me dá ânsia",
+    "dá ânsia",
+    "nojo do trabalho",
+    "nojo desse lugar",
+    "arrepio só de pensar",
+    "dá arrepio só de pensar"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "repulsa física ao pensar no trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "contando as horas",
+    "contando os minutos",
+    "olhando o relógio",
+    "só esperando a sexta",
+    "esperando a sexta-feira",
+    "esperando dar a hora",
+    "vivo pela sexta"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT11"
+   ],
+   "equivale": "só espera o fim do expediente; pouco envolvimento",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem brilho no olho",
+    "perdi o brilho",
+    "perdeu a graça",
+    "perdi o encanto",
+    "perdeu o encanto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9"
+   ],
+   "equivale": "perdeu o entusiasmo pelo trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "zero vontade",
+    "vontade zero",
+    "sem vontade nenhuma",
+    "nenhuma vontade",
+    "de má vontade"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9"
+   ],
+   "equivale": "sem entusiasmo",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "preguiça de trabalhar",
+    "preguiça de ir trabalhar",
+    "preguiça do trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT5"
+   ],
+   "equivale": "falta de ânimo para trabalhar (não é julgamento de caráter)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "foda-se o trabalho",
+    "foda-se esse trabalho",
+    "foda-se a empresa",
+    "que se foda"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT12"
+   ],
+   "equivale": "indiferença ou descaso em relação ao trabalho",
+   "uso": "baixo calão",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "que se dane",
+    "que se exploda",
+    "dane-se",
+    "danem-se",
+    "que se lasque"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT12"
+   ],
+   "equivale": "indiferença ou descaso em relação ao trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "desencanei",
+    "desencanei do trabalho",
+    "desencanar do trabalho",
+    "larguei de mão",
+    "larguei mão"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT12"
+   ],
+   "equivale": "deixou de se importar",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "chutei o balde",
+    "chutar o balde",
+    "chutando o balde",
+    "vontade de chutar o balde"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT12",
+    "BAT11"
+   ],
+   "equivale": "desistiu de se importar; pode indicar ruptura com o trabalho (conferir o contexto)",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tanto faz como tanto fez",
+    "tanto faz pra mim",
+    "pra mim tanto faz"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT12"
+   ],
+   "equivale": "indiferença",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "não visto mais a camisa",
+    "parei de vestir a camisa",
+    "não visto a camisa",
+    "desvesti a camisa"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT12"
+   ],
+   "equivale": "perdeu a identificação com a empresa",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "broxante",
+    "brochante",
+    "broxei com o trabalho",
+    "brochei com o trabalho"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9"
+   ],
+   "equivale": "desanimador; perdeu o entusiasmo",
+   "uso": "baixo calão leve",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "enxugando gelo",
+    "enxugar gelo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "sensação de esforço inútil, sem resultado",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pra inglês ver",
+    "só pra inglês ver",
+    "conversa pra boi dormir",
+    "papo de RH",
+    "só fachada",
+    "pura fachada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "descrença no sentido ou na sinceridade do trabalho",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "ninguém dá valor",
+    "ninguém liga pro que eu faço",
+    "não faz diferença nenhuma",
+    "tanto faz o que eu faço",
+    "ninguém reconhece nada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "descrença no valor do próprio trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "vendendo a alma",
+    "vendi minha alma",
+    "vendi a alma"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT13",
+    "BAT11"
+   ],
+   "equivale": "trabalho sem sentido, só por necessidade",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "trabalho de corno",
+    "serviço de corno"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13",
+    "BAT2"
+   ],
+   "equivale": "trabalho pesado e sem reconhecimento",
+   "uso": "baixo calão leve",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "vida de gado",
+    "feito gado",
+    "que nem gado",
+    "boi de piranha",
+    "bucha de canhão"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "sente-se tratado(a) como descartável",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sou só um número",
+    "só mais um número",
+    "só mais um peão",
+    "só uma peça da engrenagem",
+    "peça da engrenagem"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT13"
+   ],
+   "equivale": "sente que o trabalho não tem sentido pessoal",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "moendo gente",
+    "moedor de gente",
+    "máquina de moer gente",
+    "moer gente",
+    "fábrica de doido"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11",
+    "BAT13"
+   ],
+   "equivale": "ambiente percebido como desgastante",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "doido pra ir embora",
+    "doida pra ir embora",
+    "louco pra ir embora",
+    "louca pra ir embora",
+    "doido pra sair daqui",
+    "doida pra sair daqui",
+    "louco pra sair daqui",
+    "louca pra sair daqui"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11",
+    "BAT9"
+   ],
+   "equivale": "quer sair do trabalho; aversão",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "cansei desse trabalho",
+    "cansei dessa empresa",
+    "cansei disso aqui",
+    "cansei desse lugar"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11",
+    "BAT1"
+   ],
+   "equivale": "farto(a) do trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pra mim já deu",
+    "já deu pra mim",
+    "já deu o que tinha que dar",
+    "já deu desse trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT11"
+   ],
+   "equivale": "farto(a); pode indicar vontade de sair do emprego (conferir)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "é um porre",
+    "que porre"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11",
+    "BAT9"
+   ],
+   "equivale": "algo maçante, insuportável",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "um pé no saco",
+    "pé no saco",
+    "que saco",
+    "é um saco",
+    "um saco",
+    "puta saco"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11",
+    "BAT21"
+   ],
+   "equivale": "algo maçante ou irritante",
+   "uso": "baixo calão leve, muito comum",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "sem saco",
+    "sem saco pra nada",
+    "sem saco nenhum",
+    "perdi o saco"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT21"
+   ],
+   "equivale": "sem paciência, sem disposição",
+   "uso": "baixo calão leve",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "saco na lua",
+    "de saco na lua"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritado(a)",
+   "uso": "baixo calão leve; confirmar região",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "até a tampa",
+    "cheio até a tampa",
+    "cheia até a tampa",
+    "tô por aqui com",
+    "estou por aqui com"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT11",
+    "BAT1"
+   ],
+   "equivale": "farto(a), no limite da paciência",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tá foda",
+    "está foda",
+    "tá foda demais",
+    "tá uma merda",
+    "está uma merda"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT2",
+    "BAT11"
+   ],
+   "equivale": "situação muito difícil",
+   "uso": "baixo calão",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tá osso",
+    "tá punk",
+    "tá tenso",
+    "tá pesado",
+    "tá puxado",
+    "anda puxado",
+    "muito puxado",
+    "bem puxado",
+    "puxadíssimo",
+    "puxadíssima"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "situação difícil, que exige muito esforço",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "foco zero",
+    "zero foco",
+    "sem foco nenhum",
+    "foco de peixinho",
+    "atenção de peixinho dourado"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT14"
+   ],
+   "equivale": "dificuldade de manter o foco",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "perco o fio da meada",
+    "perdi o fio da meada",
+    "perdendo o fio da meada",
+    "perco o raciocínio",
+    "perdi o raciocínio",
+    "perco a linha de raciocínio"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT14",
+    "BAT15"
+   ],
+   "equivale": "perde o raciocínio no meio da tarefa",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "leio e releio",
+    "leio a mesma coisa",
+    "leio várias vezes",
+    "releio tudo",
+    "leio duas vezes",
+    "leio três vezes"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT17"
+   ],
+   "equivale": "dificuldade de concentração na leitura",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "memória de peixe",
+    "memória de peixinho",
+    "memória de galinha",
+    "cabeça de vento"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16"
+   ],
+   "equivale": "esquece as coisas com facilidade",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "esqueço tudo",
+    "esquecendo tudo",
+    "esqueço as coisas",
+    "esquecendo as coisas"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16"
+   ],
+   "equivale": "esquecimentos frequentes",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô aéreo",
+    "estou aéreo",
+    "ando aéreo",
+    "fico aéreo",
+    "meio aéreo",
+    "tô aérea",
+    "estou aérea",
+    "ando aérea",
+    "fico aérea",
+    "meio aérea"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16",
+    "BAT14"
+   ],
+   "equivale": "distraído(a), desligado(a)",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "aluado",
+    "aluada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16"
+   ],
+   "equivale": "distraído(a), no mundo da lua",
+   "uso": "Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô lesado",
+    "estou lesado",
+    "ando lesado",
+    "fico lesado",
+    "meio lesado",
+    "tô lesada",
+    "estou lesada",
+    "ando lesada",
+    "fico lesada",
+    "meio lesada",
+    "leseira",
+    "lesando"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT16"
+   ],
+   "equivale": "lento(a), distraído(a)",
+   "uso": "Norte e Nordeste; 'lesado' também pode ser 'prejudicado' (conferir)",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "lerdo",
+    "lerda",
+    "lerdeza",
+    "lerdando"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "raciocínio lento",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "neblina mental",
+    "névoa mental",
+    "mente nublada",
+    "cabeça nublada",
+    "cabeça enevoada",
+    "nevoeiro na cabeça"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "dificuldade de pensar com clareza",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "cabeça pesada",
+    "mente pesada",
+    "cabeça oca",
+    "cabeça de bagre"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT1"
+   ],
+   "equivale": "dificuldade de pensar com clareza",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "bugado",
+    "bugada",
+    "bugou",
+    "deu bug",
+    "dando bug",
+    "bugando"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "raciocínio travado",
+   "uso": "gíria de tecnologia, mais comum entre jovens",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "deu tilt",
+    "dando tilt",
+    "entrei em tilt",
+    "deu pau na cabeça"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "a mente travou",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "boiando",
+    "boiei",
+    "fiquei boiando"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT14"
+   ],
+   "equivale": "não acompanha o assunto",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "feito barata tonta",
+    "que nem barata tonta",
+    "barata tonta",
+    "perdido no trabalho",
+    "perdida no trabalho",
+    "sem rumo no trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT14"
+   ],
+   "equivale": "desorientado(a), sem conseguir organizar o pensamento",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "comendo bola",
+    "comi bola",
+    "comer bola"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "deixa passar coisas, erra por desatenção",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "vacilando",
+    "vacilei",
+    "dei vacilo",
+    "dando vacilo",
+    "vacilo atrás de vacilo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros ou falhas",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "bola fora",
+    "dei bola fora",
+    "dando bola fora",
+    "pisei na bola",
+    "pisando no tomate",
+    "pisei no tomate"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros no trabalho",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "trocando as bolas",
+    "troquei as bolas",
+    "troco as bolas",
+    "trocando alhos por bugalhos"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18",
+    "BAT15"
+   ],
+   "equivale": "confunde as coisas",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "fazendo lambança",
+    "fiz lambança",
+    "lambança",
+    "dei um furo",
+    "dando furo",
+    "dei furo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros ou falhas",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "fazendo cagada",
+    "fiz cagada",
+    "fiz uma cagada",
+    "cagando tudo",
+    "caguei tudo",
+    "fiz merda de novo"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "alta",
+   "itens": [
+    "BAT18"
+   ],
+   "equivale": "cometendo erros no trabalho",
+   "uso": "baixo calão",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "marcando bobeira",
+    "marquei bobeira",
+    "marcando touca",
+    "marquei touca",
+    "dormindo no ponto",
+    "dormi no ponto"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT18",
+    "BAT16"
+   ],
+   "equivale": "distração que leva a erros",
+   "uso": "gíria geral; 'marcar touca' é mais comum no Rio de Janeiro",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "engolindo sapo",
+    "engolindo sapos",
+    "engolir sapo",
+    "engulo sapo",
+    "engoli sapo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "segura emoções e ofensas sem poder reagir",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "nó na garganta",
+    "coração apertado",
+    "peito apertado",
+    "aperto no peito"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22",
+    "BAT19"
+   ],
+   "equivale": "angústia, tristeza contida",
+   "uso": "expressão geral; 'aperto no peito' também pode ser sintoma físico",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "chorando no banheiro",
+    "choro no banheiro",
+    "chorei no banheiro",
+    "segurando o choro",
+    "seguro o choro",
+    "engolindo o choro",
+    "engolir o choro"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "emoção difícil de conter no trabalho",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "desabei",
+    "desabo",
+    "desabando",
+    "desmoronei",
+    "desmoronando"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "colapso emocional, choro intenso",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "à beira de um ataque de nervos",
+    "a ponto de explodir",
+    "prestes a explodir",
+    "panela de pressão",
+    "barril de pólvora",
+    "bomba-relógio",
+    "bomba relógio"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19",
+    "BAT23"
+   ],
+   "equivale": "tensão emocional prestes a transbordar",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "nervos em frangalhos",
+    "nervos em pandarecos",
+    "nervos abalados"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "emoções difíceis de controlar",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "paciência por um fio",
+    "paciência no limite",
+    "paciência zero",
+    "zero paciência",
+    "pouca paciência"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT19"
+   ],
+   "equivale": "irritação, pouca tolerância",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "subindo pelas paredes",
+    "subo pelas paredes",
+    "cuspindo fogo",
+    "soltando fogo pelas ventas",
+    "fervendo por dentro",
+    "sangue fervendo",
+    "ferve o sangue",
+    "o sangue ferve"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21",
+    "BAT19"
+   ],
+   "equivale": "raiva intensa",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tudo me irrita",
+    "qualquer coisa me irrita",
+    "qualquer coisinha me irrita",
+    "implicando com tudo",
+    "implico com tudo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritação quando as coisas não saem como quer",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "me tira do sério",
+    "tira do sério",
+    "saí do sério",
+    "saio do sério",
+    "perdi a linha",
+    "perco a linha",
+    "perdendo a linha"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21",
+    "BAT23"
+   ],
+   "equivale": "perde o controle por irritação",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "torrando a paciência",
+    "torra a paciência",
+    "torra minha paciência",
+    "enchendo o saco",
+    "enche o saco",
+    "me enche o saco"
+   ],
+   "categoria": "baixo_calao",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritação com algo ou alguém",
+   "uso": "baixo calão leve",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "com a macaca",
+    "de ovo virado",
+    "de pá virada",
+    "com os cachorros",
+    "tô de lua",
+    "ando de lua"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT22"
+   ],
+   "equivale": "mal-humorado(a), irritadiço(a)",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô pistola",
+    "fiquei pistola",
+    "ando pistola",
+    "fico pistola"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21",
+    "BAT23"
+   ],
+   "equivale": "muito irritado(a), furioso(a)",
+   "uso": "gíria jovem; mais comum em São Paulo",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô bolado",
+    "fiquei bolado",
+    "ando bolado",
+    "fico bolado",
+    "tô bolada",
+    "fiquei bolada",
+    "ando bolada",
+    "fico bolada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT22"
+   ],
+   "equivale": "chateado(a) ou irritado(a)",
+   "uso": "Rio de Janeiro e Sudeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô retado",
+    "fiquei retado",
+    "ando retado",
+    "fico retado",
+    "tô retada",
+    "fiquei retada",
+    "ando retada",
+    "fico retada"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "muito irritado(a), bravo(a)",
+   "uso": "Bahia; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "aziado",
+    "aziada",
+    "aziume"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritado(a), mal-humorado(a)",
+   "uso": "Nordeste; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô invocado",
+    "fiquei invocado",
+    "ando invocado",
+    "fico invocado",
+    "tô invocada",
+    "fiquei invocada",
+    "ando invocada",
+    "fico invocada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritado(a), cismado(a)",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô azedo",
+    "fiquei azedo",
+    "ando azedo",
+    "fico azedo",
+    "tô azeda",
+    "fiquei azeda",
+    "ando azeda",
+    "fico azeda"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT22"
+   ],
+   "equivale": "mal-humorado(a)",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô atacado",
+    "tô atacada",
+    "ando atacado",
+    "ando atacada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritadiço(a), com pouca tolerância",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô brabo",
+    "fiquei brabo",
+    "ando brabo",
+    "fico brabo",
+    "tô braba",
+    "fiquei braba",
+    "ando braba",
+    "fico braba"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritado(a), bravo(a)",
+   "uso": "Sul e outras regiões",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "pegando ar",
+    "peguei ar",
+    "pego ar"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "irritado(a), aborrecido(a)",
+   "uso": "São Paulo; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "enfezado",
+    "enfezada",
+    "emburrado",
+    "emburrada",
+    "amuado",
+    "amuada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22",
+    "BAT21"
+   ],
+   "equivale": "aborrecido(a), fechado(a)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "de mal com o mundo",
+    "de cara amarrada",
+    "de cara fechada"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22",
+    "BAT21"
+   ],
+   "equivale": "mal-humorado(a), fechado(a)",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "virado no jiraiya",
+    "virada no jiraiya",
+    "virado no cão",
+    "virada no cão",
+    "virado no capeta",
+    "virada no capeta"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT23",
+    "BAT21"
+   ],
+   "equivale": "descontrolado(a) de raiva",
+   "uso": "'virado no cão' é comum no Nordeste; 'jiraiya' é gíria jovem",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "dei chilique",
+    "dei um chilique",
+    "tive um chilique",
+    "dar chilique",
+    "chilique"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT23"
+   ],
+   "equivale": "reação emocional exagerada",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "armei um barraco",
+    "fiz um barraco",
+    "fiz barraco",
+    "rodei a baiana",
+    "rodar a baiana",
+    "soltei os cachorros",
+    "soltar os cachorros",
+    "soltando os cachorros"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT23"
+   ],
+   "equivale": "reação exagerada, briga",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "dei patada",
+    "dei uma patada",
+    "dando patada",
+    "fui grosso",
+    "fui grossa",
+    "fui estúpido",
+    "fui estúpida",
+    "respondi atravessado",
+    "respondo atravessado",
+    "dei um coice",
+    "dando coice"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT23",
+    "BAT21"
+   ],
+   "equivale": "resposta ríspida e desproporcional",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "virei um monstro",
+    "virei uma fera",
+    "viro uma fera",
+    "viro bicho",
+    "virei bicho",
+    "virei o chato",
+    "virei a chata",
+    "eu não era assim",
+    "nem eu me aguento",
+    "nem eu me suporto"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT20",
+    "BAT23"
+   ],
+   "equivale": "não se reconhece nas próprias reações",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "perdi o controle",
+    "perco o controle",
+    "perdendo o controle",
+    "descontrolado",
+    "descontrolada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "dificuldade de controlar as emoções (conferir o contexto)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "na bad",
+    "numa bad",
+    "bad total",
+    "bateu a bad",
+    "deu uma bad"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22"
+   ],
+   "equivale": "tristeza, desânimo",
+   "uso": "gíria jovem",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "na fossa",
+    "jururu",
+    "borocoxô",
+    "macambúzio",
+    "macambúzia",
+    "cabisbaixo",
+    "cabisbaixa"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22",
+    "BAT9"
+   ],
+   "equivale": "triste, abatido(a)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "tô pra baixo",
+    "estou pra baixo",
+    "ando pra baixo",
+    "fico pra baixo",
+    "me sinto pra baixo"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22"
+   ],
+   "equivale": "triste, desanimado(a)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "triste do nada",
+    "tristeza do nada",
+    "choro do nada",
+    "vontade de chorar do nada",
+    "chateado do nada",
+    "chateada do nada",
+    "choro sem motivo",
+    "triste sem motivo"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT22"
+   ],
+   "equivale": "tristeza sem causa clara",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "desacorçoado",
+    "desacorçoada",
+    "desacoroçoado",
+    "desacoroçoada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT22"
+   ],
+   "equivale": "desanimado(a), desencorajado(a)",
+   "uso": "Minas Gerais e interior; confirmar",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "murcho",
+    "murcha",
+    "murchei"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT22"
+   ],
+   "equivale": "sem ânimo",
+   "uso": "gíria geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "aperreado",
+    "aperreada",
+    "aperreio",
+    "aperreação"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "aflito(a), angustiado(a), sob pressão",
+   "uso": "Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "agoniado",
+    "agoniada",
+    "numa agonia"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "aflito(a), angustiado(a)",
+   "uso": "Nordeste e outras regiões",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "avexado",
+    "avexada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "aflito(a), sob pressão",
+   "uso": "Nordeste",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "mais quebrado que arroz de terceira",
+    "mais quebrado do que arroz de terceira",
+    "mais quebrada que arroz de terceira",
+    "mais quebrada do que arroz de terceira",
+    "mais quebrado que arroz de quinta",
+    "mais quebrado do que arroz de quinta",
+    "mais quebrada que arroz de quinta",
+    "mais quebrada do que arroz de quinta",
+    "quebrado que nem arroz de terceira",
+    "quebrada que nem arroz de terceira"
+   ],
+   "categoria": "hiperbole",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4"
+   ],
+   "equivale": "muito cansado(a), moído(a) (também pode significar sem dinheiro: conferir o contexto)",
+   "uso": "expressão popular; comparação com o arroz barato, que vem quebrado",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "só o pó do borogodó",
+    "o pó do borogodó",
+    "pó do borogodó"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT1"
+   ],
+   "equivale": "exausto(a), sem energia nenhuma",
+   "uso": "expressão popular; variante de 'só o pó'",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "mais perdido que cego em tiroteio",
+    "mais perdida que cega em tiroteio",
+    "mais perdida que cego em tiroteio",
+    "perdido que nem cego em tiroteio",
+    "perdida que nem cega em tiroteio",
+    "perdido feito cego em tiroteio",
+    "mais perdido que cachorro em dia de mudança",
+    "mais perdida que cachorro em dia de mudança",
+    "mais perdido que cachorro que caiu da mudança",
+    "mais perdida que cachorro que caiu da mudança"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT14"
+   ],
+   "equivale": "desorientado(a), sem conseguir pensar com clareza sob pressão",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "burro de carga",
+    "que nem mula",
+    "feito mula",
+    "jogando tudo pra mula",
+    "jogam tudo pra mula",
+    "jogando a responsabilidade pra mula",
+    "jogando as responsabilidades pra mula",
+    "jogando a responsabilidades pra mula",
+    "sobra tudo pra mim",
+    "sobra sempre pra mim",
+    "tudo cai nas minhas costas",
+    "tudo nas minhas costas"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "sobrecarregado(a), assumindo o trabalho dos outros",
+   "uso": "expressão idiomática",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "desmilinguido",
+    "desmilinguida",
+    "todo desmilinguido",
+    "toda desmilinguida"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT4",
+    "BAT9"
+   ],
+   "equivale": "abatido(a), sem força nem vida",
+   "uso": "Nordeste",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "tô morgado",
+    "estou morgado",
+    "ando morgado",
+    "fico morgado",
+    "fiquei morgado",
+    "me sinto morgado",
+    "tô morgada",
+    "estou morgada",
+    "ando morgada",
+    "fico morgada",
+    "fiquei morgada",
+    "me sinto morgada",
+    "morgando",
+    "de morgação",
+    "uma morgação"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT22"
+   ],
+   "equivale": "desanimado(a), apático(a)",
+   "uso": "Nordeste, sobretudo Pernambuco",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "abichornado",
+    "abichornada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22",
+    "BAT9"
+   ],
+   "equivale": "desanimado(a), triste",
+   "uso": "Rio Grande do Sul",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "mufino",
+    "mufina"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT22"
+   ],
+   "equivale": "abatido(a), tristonho(a)",
+   "uso": "Norte (Amazônia); confirmar",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "amofinado",
+    "amofinada",
+    "amofinando"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT22"
+   ],
+   "equivale": "aborrecido(a), contrariado(a)",
+   "uso": "Nordeste",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "tô na bruxa",
+    "estou na bruxa",
+    "fiquei na bruxa",
+    "ando na bruxa",
+    "ficar na bruxa",
+    "estar na bruxa"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21"
+   ],
+   "equivale": "com muita raiva, irritado(a)",
+   "uso": "Bahia",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "tô com a gota",
+    "fiquei com a gota",
+    "ficar com a gota",
+    "tava com a gota",
+    "estou com a gota",
+    "me deixa com a gota",
+    "me deixam com a gota",
+    "deixa a gente com a gota"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT21",
+    "BAT23"
+   ],
+   "equivale": "com raiva, nervoso(a)",
+   "uso": "Paraíba e Nordeste; não confundir com a doença 'gota'",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "bexiga taboca",
+    "bexiga lixa"
+   ],
+   "categoria": "regional",
+   "intensidade": "alta",
+   "itens": [
+    "BAT23",
+    "BAT21"
+   ],
+   "equivale": "fúria, raiva muito grande",
+   "uso": "Rio Grande do Norte; confirmar",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "me aperreia",
+    "aperreando",
+    "aperreia demais"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT21",
+    "BAT19"
+   ],
+   "equivale": "algo que irrita e incomoda",
+   "uso": "Ceará e Nordeste",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "gastura",
+    "me dá gastura",
+    "uma gastura"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT21"
+   ],
+   "equivale": "aflição, agonia, incômodo",
+   "uso": "Minas Gerais",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "apombaiado",
+    "apombaiada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT16",
+    "BAT15"
+   ],
+   "equivale": "distraído(a), que não consegue captar",
+   "uso": "Nordeste, sobretudo Paraíba",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "baratinado",
+    "baratinada",
+    "tô baratinado",
+    "tô baratinada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15",
+    "BAT14"
+   ],
+   "equivale": "perdido(a), sem rumo",
+   "uso": "Pernambuco e outras regiões",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "tô areado",
+    "estou areado",
+    "ando areado",
+    "fico areado",
+    "fiquei areado",
+    "me sinto areado",
+    "tô areada",
+    "estou areada",
+    "ando areada",
+    "fico areada",
+    "fiquei areada",
+    "me sinto areada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "perdido(a), confuso(a)",
+   "uso": "Ceará; confirmar",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "mosqueando",
+    "mosqueei",
+    "mosquear"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT14",
+    "BAT18"
+   ],
+   "equivale": "se distrai e perde a atenção",
+   "uso": "Rio Grande do Sul",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "oncotô",
+    "não sei oncotô",
+    "nem sei oncotô"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT15"
+   ],
+   "equivale": "desorientado(a), sem saber onde está",
+   "uso": "Minas Gerais",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "azogado",
+    "azogada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19"
+   ],
+   "equivale": "ansioso(a), agitado(a)",
+   "uso": "Alagoas; confirmar",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "atucanado",
+    "atucanada"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT22"
+   ],
+   "equivale": "preocupado(a), aflito(a)",
+   "uso": "Rio Grande do Sul",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "encafifado",
+    "encafifada",
+    "encafifado com o trabalho"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT19",
+    "BAT14"
+   ],
+   "equivale": "cismado(a), com algo martelando na cabeça",
+   "uso": "Minas Gerais",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "num nó cego",
+    "num nó cego no trabalho",
+    "tô num nó cego"
+   ],
+   "categoria": "regional",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT2"
+   ],
+   "equivale": "situação difícil, sem saída fácil",
+   "uso": "Nordeste",
+   "fonte": "pesquisa web (dez/2026): listas regionais de gírias; sentido reescrito pela equipe; revisar com falantes"
+  },
+  {
+   "padroes": [
+    "trabalhando feito cachorro",
+    "trabalho feito cachorro",
+    "trabalhando que nem cachorro",
+    "trabalho que nem cachorro",
+    "trabalhando feito um condenado",
+    "trabalhando feito escravo",
+    "trabalho feito escravo",
+    "trabalhando feito um burro de carga",
+    "trabalhando igual cachorro",
+    "ralando feito cachorro"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT2",
+    "BAT1"
+   ],
+   "equivale": "sobrecarga, trabalho excessivo e desgastante",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "dia e noite sem descanso",
+    "sem descanso",
+    "sem descansar",
+    "trabalho dia e noite",
+    "trabalhando dia e noite",
+    "não tenho descanso",
+    "nem fim de semana",
+    "sem folga"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT3",
+    "BAT2"
+   ],
+   "equivale": "sem pausa para recuperar a energia",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "não quero mais nada com nada",
+    "não quero nada com nada",
+    "não quero saber de nada",
+    "não tenho vontade de nada",
+    "sem vontade de nada"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT9",
+    "BAT22"
+   ],
+   "equivale": "desânimo e falta de interesse (conferir o contexto)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "mandar tudo para o alto",
+    "mandar tudo pro alto",
+    "jogar tudo para o alto",
+    "jogar tudo pro alto",
+    "chutar tudo",
+    "largar tudo",
+    "vontade de largar tudo",
+    "vontade de sumir do trabalho"
+   ],
+   "categoria": "giria",
+   "intensidade": "alta",
+   "itens": [
+    "BAT12",
+    "BAT11"
+   ],
+   "equivale": "vontade de romper com o trabalho; pode indicar intenção de sair do emprego (conferir o contexto)",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  },
+  {
+   "padroes": [
+    "o dia não rende",
+    "o dia não passa",
+    "o dia se arrasta"
+   ],
+   "categoria": "giria",
+   "intensidade": "moderada",
+   "itens": [
+    "BAT9",
+    "BAT6"
+   ],
+   "equivale": "o trabalho parece arrastado, sem ânimo",
+   "uso": "expressão geral",
+   "fonte": "rascunho v2 da equipe (dez/2026)"
+  }
+ ],
+ "intensificadores": [
+  {
+   "expressao": "pra burro",
+   "grau": "forte",
+   "nota": "intensificador muito comum; reforça o que vem antes"
+  },
+  {
+   "expressao": "pra caramba",
+   "grau": "leve",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra caralho",
+   "grau": "forte",
+   "nota": "intensificador (baixo calão)"
+  },
+  {
+   "expressao": "pra cacete",
+   "grau": "forte",
+   "nota": "intensificador (baixo calão leve)"
+  },
+  {
+   "expressao": "pra porra",
+   "grau": "forte",
+   "nota": "intensificador (baixo calão)"
+  },
+  {
+   "expressao": "pra danar",
+   "grau": "forte",
+   "nota": "intensificador; comum no Nordeste e em outras regiões"
+  },
+  {
+   "expressao": "pra valer",
+   "grau": "leve",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "demais da conta",
+   "grau": "forte",
+   "nota": "intensificador; comum em algumas regiões"
+  },
+  {
+   "expressao": "horrores",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "de matar",
+   "grau": "forte",
+   "nota": "intensificador em exagero de linguagem (ex.: \"cansaço de matar\"); não é ideação"
+  },
+  {
+   "expressao": "de lascar",
+   "grau": "forte",
+   "nota": "intensificador; comum no Nordeste"
+  },
+  {
+   "expressao": "pra caraio",
+   "grau": "forte",
+   "nota": "intensificador (baixo calão)"
+  },
+  {
+   "expressao": "pra chuchu",
+   "grau": "leve",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra xuxu",
+   "grau": "leve",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "à beça",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pacas",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra cachorro",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra baralho",
+   "grau": "forte",
+   "nota": "intensificador (forma atenuada de baixo calão)"
+  },
+  {
+   "expressao": "bagarai",
+   "grau": "forte",
+   "nota": "intensificador (forma atenuada de baixo calão)"
+  },
+  {
+   "expressao": "pra cacilda",
+   "grau": "leve",
+   "nota": "intensificador (forma atenuada)"
+  },
+  {
+   "expressao": "que só",
+   "grau": "forte",
+   "nota": "intensificador; comum no Nordeste (\"cansado que só\")"
+  },
+  {
+   "expressao": "da porra",
+   "grau": "forte",
+   "nota": "intensificador (baixo calão)"
+  },
+  {
+   "expressao": "do cão",
+   "grau": "forte",
+   "nota": "intensificador; comum no Nordeste (\"cansaço do cão\")"
+  },
+  {
+   "expressao": "dos infernos",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra dedéu",
+   "grau": "forte",
+   "nota": "intensificador; Sul e Minas Gerais"
+  },
+  {
+   "expressao": "barbaridade",
+   "grau": "forte",
+   "nota": "intensificador; comum no Sul"
+  },
+  {
+   "expressao": "tri",
+   "grau": "forte",
+   "nota": "intensificador; comum no Rio Grande do Sul (\"tri cansado\")"
+  },
+  {
+   "expressao": "mó",
+   "grau": "forte",
+   "nota": "intensificador; gíria de São Paulo (\"mó cansaço\")"
+  },
+  {
+   "expressao": "um bocado",
+   "grau": "leve",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "uma porrada de",
+   "grau": "forte",
+   "nota": "intensificador de quantidade (baixo calão)"
+  },
+  {
+   "expressao": "um caminhão de",
+   "grau": "forte",
+   "nota": "intensificador de quantidade"
+  },
+  {
+   "expressao": "de doer",
+   "grau": "forte",
+   "nota": "intensificador (\"cansaço de doer\")"
+  },
+  {
+   "expressao": "de rachar",
+   "grau": "forte",
+   "nota": "intensificador (\"dor de cabeça de rachar\")"
+  },
+  {
+   "expressao": "absurdamente",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "pra lá de",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "a rodo",
+   "grau": "forte",
+   "nota": "intensificador de quantidade"
+  },
+  {
+   "expressao": "até dizer chega",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "até não poder mais",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "até o talo",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "estupidamente",
+   "grau": "forte",
+   "nota": "intensificador"
+  },
+  {
+   "expressao": "um tantão",
+   "grau": "leve",
+   "nota": "intensificador"
+  }
+ ],
+ "palavroes": [
+  {
+   "termo": "porra",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "caralho",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "merda",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "bosta",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "foda",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fodido",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fodida",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "foder",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fodendo",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "cacete",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "puta",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "puto",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "pqp",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "puta que pariu",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "cagada",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "inferno",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "caramba",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "porcaria",
+   "grau": "leve",
+   "funcao": "expressão de desagrado; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "krl",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "crl",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "caraio",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "carai",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "poha",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "porras",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "merdas",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "puta merda",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "putaria",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "foda-se",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fodeu",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fudeu",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fudido",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fudida",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "se fodeu",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "cu",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "pau no cu",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "vsf",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "vtnc",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "tnc",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fdp",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "filho da puta",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "filha da puta",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "fela da puta",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (forma comum no Nordeste)"
+  },
+  {
+   "termo": "fi duma égua",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco (forma comum no Pará e no Norte)"
+  },
+  {
+   "termo": "cuzão",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "arrombado",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "arrombada",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "desgraçado",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "desgraçada",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "maldito",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "maldita",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "que droga",
+   "grau": "leve",
+   "funcao": "expressão de desagrado; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "que diabo",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "diacho",
+   "grau": "leve",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "escroto",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "escrota",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "babaca",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "otário",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "otária",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "lazarento",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (forma comum no Sul)"
+  },
+  {
+   "termo": "lazarenta",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (forma comum no Sul)"
+  },
+  {
+   "termo": "cabrunco",
+   "grau": "forte",
+   "funcao": "intensificação ou expressão de irritação; por si só não indica agressividade nem risco (forma comum no Nordeste)"
+  },
+  {
+   "termo": "jaguara",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (forma comum no Rio Grande do Sul: pessoa ordinária, sem caráter)"
+  },
+  {
+   "termo": "abestado",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Nordeste: bobo, tolo)"
+  },
+  {
+   "termo": "abestalhado",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Nordeste: bobo, desastrado)"
+  },
+  {
+   "termo": "abilolado",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Nordeste: sem juízo)"
+  },
+  {
+   "termo": "abirobado",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Ceará: bobo, sem juízo)"
+  },
+  {
+   "termo": "alma sebosa",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Pernambuco: pessoa de índole ruim)"
+  },
+  {
+   "termo": "caba de peia",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Alagoas e Nordeste: safado, malandro)"
+  },
+  {
+   "termo": "cabra de peia",
+   "grau": "forte",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Nordeste: safado, malandro)"
+  },
+  {
+   "termo": "fi de mã",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Maranhão: forma de 'filho da mãe')"
+  },
+  {
+   "termo": "filho da mãe",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "filha da mãe",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco"
+  },
+  {
+   "termo": "telezé",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Norte: babaca, sem noção)"
+  },
+  {
+   "termo": "tobó",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Norte: bobo, tolo)"
+  },
+  {
+   "termo": "fuleiro",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (pessoa pouco confiável)"
+  },
+  {
+   "termo": "tramposo",
+   "grau": "leve",
+   "funcao": "xingamento; pode ser dirigido a alguém, mas por si só não indica agressividade nem risco (Rio Grande do Sul: traiçoeiro)"
+  }
+ ],
+ "trabalho": [
+  "trampo",
+  "batente",
+  "labuta",
+  "firma",
+  "bico",
+  "emprego",
+  "serviço",
+  "expediente",
+  "plantão",
+  "turno",
+  "patrão",
+  "chefe",
+  "encarregado",
+  "empresa",
+  "escritório",
+  "gerente",
+  "gestor",
+  "gestora",
+  "supervisor",
+  "supervisora",
+  "coordenador",
+  "coordenadora",
+  "chefia",
+  "chefão",
+  "diretoria",
+  "RH",
+  "meta",
+  "metas",
+  "reunião",
+  "reuniões",
+  "home office",
+  "escala",
+  "hora extra",
+  "horas extras",
+  "banco de horas",
+  "folga",
+  "demanda",
+  "demandas",
+  "prazo",
+  "prazos",
+  "cliente",
+  "clientes",
+  "equipe",
+  "colega",
+  "colegas",
+  "freela",
+  "frila",
+  "job",
+  "corre",
+  "trampar",
+  "trampando",
+  "carteira assinada",
+  "CLT",
+  "PJ",
+  "plantonista",
+  "bater ponto",
+  "ponto eletrônico"
+ ]
+}
